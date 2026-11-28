@@ -1,35 +1,35 @@
 # NYZ Uptime — Status
 
-**21/25 sites up** · **4 down** · last checked Nov 28, 2026, 13:18 (America/Toronto)
+**21/25 sites up** · **4 down** · last checked Nov 28, 2026, 18:46 (America/Toronto)
 
-> 🔴 **Down now:** `247icedream.com` (SSL certificate name mismatch, 96d) · `hinduvidyamission.org` (SSL certificate name mismatch, 96d) · `lifeshades.ca` (HTTP 503, 87d) · `singlaimmigration.ca` (HTTP 500, 45d)
+> 🔴 **Down now:** `247icedream.com` (SSL certificate name mismatch, 96d) · `hinduvidyamission.org` (SSL certificate name mismatch, 96d) · `lifeshades.ca` (HTTP 503, 88d) · `singlaimmigration.ca` (HTTP 500, 46d)
 
 | Site | Status | 24h | 7d | 30d | Avg (7d) | SSL |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | [247icedream.com](https://247icedream.com) | 🔴 down — SSL certificate name mismatch | 0.00% | 0.00% | 0.00% | — | — |
-| [77inches.ca](https://77inches.ca) | 🟢 up | 100% | 100% | 100% | 650ms | 136d |
-| [accountrai.ca](https://accountrai.ca) | 🟢 up | 100% | 100% | 100% | 616ms | 16d |
-| [brothersinarmsmemorial.ca](https://brothersinarmsmemorial.ca) | 🟢 up | 100% | 100% | 100% | 570ms | 45d |
-| [burritoguyz.ca](https://burritoguyz.ca) | 🟢 up | 100% | 100% | 100% | 389ms | 63d |
-| [chinmayalondon.org](https://chinmayalondon.org) | 🟢 up | 100% | 100% | 100% | 598ms | 101d |
-| [downsouthwellness.com](https://downsouthwellness.com) | 🟢 up | 100% | 100% | 100% | 3652ms | 90d |
-| [drzhengdentistry.com](https://drzhengdentistry.com) | 🟢 up | 100% | 100% | 100% | 1155ms | 78d |
-| [exeterdentalcare.ca](https://exeterdentalcare.ca) | 🟢 up | 100% | 100% | 100% | 1968ms | 54d |
-| [foundationpt.ca](https://foundationpt.ca) | 🟢 up | 100% | 100% | 100% | 1853ms | 132d |
-| [globalsage.org](https://globalsage.org) | 🟢 up | 100% | 100% | 100% | 3212ms | 102d |
-| [gobalsage.org](https://gobalsage.org) | 🟢 up | 100% | 100% | 100% | 2576ms | 101d |
-| [hcclondon.ca](https://hcclondon.ca) | 🟢 up | 100% | 100% | 100% | 390ms | 114d |
+| [77inches.ca](https://77inches.ca) | 🟢 up | 100% | 100% | 100% | 659ms | 136d |
+| [accountrai.ca](https://accountrai.ca) | 🟢 up | 100% | 100% | 100% | 641ms | 15d |
+| [brothersinarmsmemorial.ca](https://brothersinarmsmemorial.ca) | 🟢 up | 100% | 100% | 100% | 572ms | 44d |
+| [burritoguyz.ca](https://burritoguyz.ca) | 🟢 up | 100% | 100% | 100% | 371ms | 63d |
+| [chinmayalondon.org](https://chinmayalondon.org) | 🟢 up | 100% | 100% | 100% | 596ms | 101d |
+| [downsouthwellness.com](https://downsouthwellness.com) | 🟢 up | 100% | 100% | 100% | 3640ms | 90d |
+| [drzhengdentistry.com](https://drzhengdentistry.com) | 🟢 up | 100% | 100% | 100% | 1139ms | 78d |
+| [exeterdentalcare.ca](https://exeterdentalcare.ca) | 🟢 up | 100% | 100% | 100% | 1811ms | 54d |
+| [foundationpt.ca](https://foundationpt.ca) | 🟢 up | 100% | 100% | 100% | 1991ms | 132d |
+| [globalsage.org](https://globalsage.org) | 🟢 up | 100% | 100% | 100% | 3299ms | 102d |
+| [gobalsage.org](https://gobalsage.org) | 🟢 up | 100% | 100% | 100% | 2568ms | 101d |
+| [hcclondon.ca](https://hcclondon.ca) | 🟢 up | 100% | 100% | 100% | 370ms | 114d |
 | [hinduvidyamission.org](https://hinduvidyamission.org) | 🔴 down — SSL certificate name mismatch | 0.00% | 0.00% | 0.00% | — | — |
 | [lifeshades.ca](https://lifeshades.ca) | 🔴 down — HTTP 503 | 0.00% | 0.00% | 0.00% | — | 177d |
-| [londongranite.ca](https://londongranite.ca) | 🟢 up | 100% | 100% | 100% | 816ms | 76d |
-| [mydanini.com](https://mydanini.com) | 🟢 up | 100% | 100% | 100% | 252ms | 35d |
-| [nyzdigitals.com](https://nyzdigitals.com) | 🟢 up | 100% | 100% | 100% | 578ms | 85d |
-| [nyzmedia.ca](https://nyzmedia.ca) | 🟢 up | 100% | 27.27% | 22.12% | 977ms | 77d |
-| [shixa.ca](https://shixa.ca) | 🟢 up | 100% | 100% | 100% | 628ms | 65d |
+| [londongranite.ca](https://londongranite.ca) | 🟢 up | 100% | 100% | 100% | 812ms | 76d |
+| [mydanini.com](https://mydanini.com) | 🟢 up | 100% | 100% | 100% | 248ms | 35d |
+| [nyzdigitals.com](https://nyzdigitals.com) | 🟢 up | 100% | 100% | 100% | 563ms | 84d |
+| [nyzmedia.ca](https://nyzmedia.ca) | 🟢 up | 100% | 33.33% | 23.21% | 850ms | 77d |
+| [shixa.ca](https://shixa.ca) | 🟢 up | 100% | 100% | 100% | 612ms | 64d |
 | [singlaimmigration.ca](https://singlaimmigration.ca) | 🔴 down — HTTP 500 | 0.00% | 0.00% | 0.00% | — | 148d |
-| [southlondonmoleclinic.ca](https://southlondonmoleclinic.ca) | 🟢 up | 100% | 100% | 98.23% | 345ms | 88d |
-| [spheredentalgroup.ca](https://spheredentalgroup.ca) | 🟢 up | 100% | 100% | 100% | 2605ms | 102d |
-| [www.srishticanada.org](https://www.srishticanada.org) | 🟢 up | 100% | 100% | 100% | 1891ms | 35d |
-| [tacozntreatz.ca](https://tacozntreatz.ca) | 🟢 up | 100% | 100% | 100% | 344ms | 71d |
+| [southlondonmoleclinic.ca](https://southlondonmoleclinic.ca) | 🟢 up | 100% | 100% | 98.21% | 354ms | 188d |
+| [spheredentalgroup.ca](https://spheredentalgroup.ca) | 🟢 up | 100% | 100% | 100% | 2525ms | 102d |
+| [www.srishticanada.org](https://www.srishticanada.org) | 🟢 up | 100% | 100% | 100% | 2087ms | 34d |
+| [tacozntreatz.ca](https://tacozntreatz.ca) | 🟢 up | 100% | 100% | 100% | 320ms | 70d |
 
 <sub>Generated by `report.js`. Source of truth: `state.json` + `history/`. Alerts go to Telegram.</sub>
