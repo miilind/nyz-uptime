@@ -1,35 +1,35 @@
 # NYZ Uptime — Status
 
-**20/25 sites up** · **5 down** · last checked Dec 11, 2026, 19:51 (America/Toronto)
+**19/25 sites up** · **6 down** · last checked Dec 12, 2026, 10:08 (America/Toronto)
 
-> 🔴 **Down now:** `247icedream.com` (SSL certificate name mismatch, 109d) · `hinduvidyamission.org` (SSL certificate name mismatch, 109d) · `lifeshades.ca` (HTTP 503, 101d) · `nyzmedia.ca` (DNS lookup failed, 6d) · `singlaimmigration.ca` (HTTP 500, 5d)
+> 🔴 **Down now:** `247icedream.com` (SSL certificate name mismatch, 109d) · `77inches.ca` (HTTP 502, 1m) · `hinduvidyamission.org` (SSL certificate name mismatch, 109d) · `lifeshades.ca` (HTTP 503, 101d) · `nyzmedia.ca` (DNS lookup failed, 6d) · `singlaimmigration.ca` (HTTP 500, 6d)
 
 | Site | Status | 24h | 7d | 30d | Avg (7d) | SSL |
 | --- | --- | ---: | ---: | ---: | ---: | ---: |
 | [247icedream.com](https://247icedream.com) | 🔴 down — SSL certificate name mismatch | 0.00% | 0.00% | 0.00% | — | — |
-| [77inches.ca](https://77inches.ca) | 🟢 up | 100% | 100% | 100% | 639ms | 123d |
-| [accountrai.ca](https://accountrai.ca) | 🟢 up | 100% | 100% | 100% | 686ms | 79d |
-| [brothersinarmsmemorial.ca](https://brothersinarmsmemorial.ca) | 🟢 up | 100% | 100% | 100% | 668ms | 31d |
-| [burritoguyz.ca](https://burritoguyz.ca) | 🟢 up | 100% | 100% | 100% | 320ms | 50d |
-| [chinmayalondon.org](https://chinmayalondon.org) | 🟢 up | 100% | 100% | 100% | 715ms | 88d |
-| [downsouthwellness.com](https://downsouthwellness.com) | 🟢 up | 100% | 100% | 100% | 768ms | 79d |
-| [drzhengdentistry.com](https://drzhengdentistry.com) | 🟢 up | 100% | 100% | 100% | 1413ms | 65d |
-| [exeterdentalcare.ca](https://exeterdentalcare.ca) | 🟢 up | 100% | 100% | 100% | 3183ms | 41d |
-| [foundationpt.ca](https://foundationpt.ca) | 🟢 up | 100% | 100% | 100% | 2426ms | 119d |
-| [globalsage.org](https://globalsage.org) | 🟢 up | 100% | 100% | 100% | 3397ms | 89d |
-| [gobalsage.org](https://gobalsage.org) | 🟢 up | 100% | 100% | 100% | 3490ms | 88d |
-| [hcclondon.ca](https://hcclondon.ca) | 🟢 up | 100% | 100% | 100% | 498ms | 101d |
+| [77inches.ca](https://77inches.ca) | 🔴 down — HTTP 502 | 50.00% | 93.75% | 98.82% | 677ms | 123d |
+| [accountrai.ca](https://accountrai.ca) | 🟢 up | 100% | 100% | 100% | 710ms | 78d |
+| [brothersinarmsmemorial.ca](https://brothersinarmsmemorial.ca) | 🟢 up | 100% | 100% | 100% | 675ms | 30d |
+| [burritoguyz.ca](https://burritoguyz.ca) | 🟢 up | 100% | 100% | 100% | 316ms | 49d |
+| [chinmayalondon.org](https://chinmayalondon.org) | 🟢 up | 100% | 100% | 100% | 741ms | 88d |
+| [downsouthwellness.com](https://downsouthwellness.com) | 🟢 up | 100% | 100% | 100% | 783ms | 78d |
+| [drzhengdentistry.com](https://drzhengdentistry.com) | 🟢 up | 100% | 100% | 100% | 1457ms | 64d |
+| [exeterdentalcare.ca](https://exeterdentalcare.ca) | 🟢 up | 100% | 100% | 100% | 3062ms | 40d |
+| [foundationpt.ca](https://foundationpt.ca) | 🟢 up | 100% | 100% | 100% | 2817ms | 119d |
+| [globalsage.org](https://globalsage.org) | 🟢 up | 100% | 100% | 100% | 3656ms | 88d |
+| [gobalsage.org](https://gobalsage.org) | 🟢 up | 100% | 100% | 100% | 2847ms | 87d |
+| [hcclondon.ca](https://hcclondon.ca) | 🟢 up | 100% | 100% | 100% | 503ms | 100d |
 | [hinduvidyamission.org](https://hinduvidyamission.org) | 🔴 down — SSL certificate name mismatch | 0.00% | 0.00% | 0.00% | — | — |
 | [lifeshades.ca](https://lifeshades.ca) | 🔴 down — HTTP 503 | 0.00% | 0.00% | 0.00% | — | 177d |
-| [londongranite.ca](https://londongranite.ca) | 🟢 up | 100% | 100% | 100% | 1050ms | 62d |
-| [mydanini.com](https://mydanini.com) | 🟢 up | 100% | 100% | 100% | 374ms | 82d |
-| [nyzdigitals.com](https://nyzdigitals.com) | 🟢 up | 100% | 100% | 100% | 420ms | 72d |
-| [nyzmedia.ca](https://nyzmedia.ca) | 🔴 down — DNS lookup failed | 0.00% | 11.76% | 45.35% | 251ms | 71d |
-| [shixa.ca](https://shixa.ca) | 🟢 up | 100% | 100% | 100% | 590ms | 52d |
-| [singlaimmigration.ca](https://singlaimmigration.ca) | 🔴 down — HTTP 500 | 0.00% | 5.88% | 1.16% | 807ms | 94d |
-| [southlondonmoleclinic.ca](https://southlondonmoleclinic.ca) | 🟢 up | 50.00% | 88.24% | 97.67% | 173ms | 74d |
-| [spheredentalgroup.ca](https://spheredentalgroup.ca) | 🟢 up | 100% | 100% | 100% | 2630ms | 89d |
-| [www.srishticanada.org](https://www.srishticanada.org) | 🟢 up | 100% | 100% | 100% | 1481ms | 84d |
-| [tacozntreatz.ca](https://tacozntreatz.ca) | 🟢 up | 100% | 100% | 100% | 266ms | 81d |
+| [londongranite.ca](https://londongranite.ca) | 🟢 up | 100% | 100% | 100% | 1121ms | 61d |
+| [mydanini.com](https://mydanini.com) | 🟢 up | 100% | 100% | 100% | 364ms | 81d |
+| [nyzdigitals.com](https://nyzdigitals.com) | 🟢 up | 100% | 100% | 100% | 432ms | 71d |
+| [nyzmedia.ca](https://nyzmedia.ca) | 🔴 down — DNS lookup failed | 0.00% | 0.00% | 45.88% | — | 71d |
+| [shixa.ca](https://shixa.ca) | 🟢 up | 100% | 100% | 100% | 596ms | 50d |
+| [singlaimmigration.ca](https://singlaimmigration.ca) | 🔴 down — HTTP 500 | 0.00% | 6.25% | 1.18% | 807ms | 94d |
+| [southlondonmoleclinic.ca](https://southlondonmoleclinic.ca) | 🟢 up | 100% | 87.50% | 97.65% | 179ms | 74d |
+| [spheredentalgroup.ca](https://spheredentalgroup.ca) | 🟢 up | 100% | 100% | 100% | 2102ms | 88d |
+| [www.srishticanada.org](https://www.srishticanada.org) | 🟢 up | 100% | 100% | 100% | 1593ms | 83d |
+| [tacozntreatz.ca](https://tacozntreatz.ca) | 🟢 up | 100% | 100% | 100% | 267ms | 80d |
 
 <sub>Generated by `report.js`. Source of truth: `state.json` + `history/`. Alerts go to Telegram.</sub>
